@@ -1,0 +1,17 @@
+# 金铲铲助手依赖
+# Python 3.8+ required (Python 3.14 compatible)
+
+# Core
+PyQt5>=5.15.0
+numpy>=1.20.0
+opencv-python>=4.5.0
+Pillow>=9.0.0
+
+# OCR
+pytesseract>=0.3.8
+
+# Windows API
+pywin32>=300
+
+# Logging
+colorlog>=6.0.0

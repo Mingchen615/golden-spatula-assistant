@@ -1,0 +1,30 @@
+{
+    "window_title": "腾讯手游助手",
+    "capture_interval": 2,
+    "auto_detect_window": true,
+    "show_overlay": true,
+    "overlay_opacity": 0.9,
+    "monitoring_enabled": false,
+    "ocr_language": "chi_sim+eng",
+    "game_region": {
+        "shop_x": 0,
+        "shop_y": 0,
+        "shop_width": 800,
+        "shop_height": 200,
+        "gold_x": 0,
+        "gold_y": 0,
+        "level_x": 0,
+        "level_y": 0,
+        "board_x": 0,
+        "board_y": 0
+    },
+    "recommendation": {
+        "max_compositions": 5,
+        "sort_by": "rating"
+    },
+    "shortcuts": {
+        "toggle_monitoring": "F9",
+        "refresh_recommendation": "F10",
+        "show_hide": "F11"
+    }
+}

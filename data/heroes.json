@@ -1,0 +1,57 @@
+{
+    "version": "S17",
+    "season": "星神赛季",
+    "update_time": "2025-01-15",
+    "champions": {
+        "1_cost": [
+            {"name": "VN", "cost": 1, "traits": ["暗星", "游侠"], "icon": "vn.png"},
+            {"name": "卡萨丁", "cost": 1, "traits": ["星神", "渗透者"], "icon": "kasadin.png"},
+            {"name": "弗拉基米尔", "cost": 1, "traits": ["星神", "法师"], "icon": "vladimir.png"},
+            {"name": "波比", "cost": 1, "traits": ["圣光卫士", "重装战士"], "icon": "poppy.png"},
+            {"name": "诺手", "cost": 1, "traits": ["福星", "重装战士"], "icon": "darius.png"}
+        ],
+        "2_cost": [
+            {"name": "机器人", "cost": 2, "traits": ["斗士", "钩锁战士"], "icon": "blitz.png"},
+            {"name": "蕾欧娜", "cost": 2, "traits": ["圣光卫士", "护卫"], "icon": "leona.png"},
+            {"name": "梦魇", "cost": 2, "traits": ["星神", "刺客"], "icon": "nocturne.png"},
+            {"name": "皎月", "cost": 2, "traits": ["星神", "刺客"], "icon": "Diana.png"},
+            {"name": "韦鲁斯", "cost": 2, "traits": ["破败军团", "狙神"], "icon": "varus.png"},
+            {"name": "吉格斯", "cost": 2, "traits": ["约德尔人", "法师"], "icon": "ziggs.png"}
+        ],
+        "3_cost": [
+            {"name": "蔚", "cost": 3, "traits": ["斗士", "强袭枪手"], "icon": "vi.png"},
+            {"name": "EZ", "cost": 3, "traits": ["星神", "强袭枪手"], "icon": "ezreal.png"},
+            {"name": "艾希", "cost": 3, "traits": ["游侠", "仙术师"], "icon": "ashe.png"},
+            {"name": "卡特琳娜", "cost": 3, "traits": ["福星", "刺客"], "icon": "katarina.png"},
+            {"name": "卡尔玛", "cost": 3, "traits": ["暗星", "秘术师"], "icon": "karma.png"},
+            {"name": "潘森", "cost": 3, "traits": ["破败军团", "护卫"], "icon": "pangolier.png"}
+        ],
+        "4_cost": [
+            {"name": "寒冰", "cost": 4, "traits": ["宇航员", "狙神"], "icon": "azir.png"},
+            {"name": "纳尔", "cost": 4, "traits": ["宇航员", "斗士"], "icon": "gnar.png"},
+            {"name": "艾克", "cost": 4, "traits": ["刺客", "时光"], "icon": "ekko.png"},
+            {"name": "金克丝", "cost": 4, "traits": ["福星", "强袭枪手"], "icon": "jinx.png"},
+            {"name": "烬", "cost": 4, "traits": ["宇航员", "狙神"], "icon": "jhin.png"},
+            {"name": "卢锡安", "cost": 4, "traits": ["破败军团", "强袭枪手"], "icon": "lucian.png"}
+        ],
+        "5_cost": [
+            {"name": "凯隐", "cost": 5, "traits": ["福星", "夜影"], "icon": "kayn.png"},
+            {"name": "塔姆", "cost": 5, "traits": ["福星", "食神"], "icon": "tahm.png"},
+            {"name": "女枪", "cost": 5, "traits": ["银河魔装机神", "杀手"], "icon": "missfortune.png"},
+            {"name": "死歌", "cost": 5, "traits": ["暗星", "法师"], "icon": "karthus.png"},
+            {"name": "泽拉斯", "cost": 5, "traits": ["暗星", "法师"], "icon": "xinzhao.png"}
+        ]
+    },
+    "traits": {
+        "星神": {"min_units": 2, "effects": ["吸血", "治疗"]},
+        "法师": {"min_units": 3, "effects": ["法强", "法术暴击"]},
+        "刺客": {"min_units": 2, "effects": ["暴击", "攻速"]},
+        "狙神": {"min_units": 2, "effects": ["额外伤害"]},
+        "斗士": {"min_units": 2, "effects": ["生命值"]},
+        "宇航员": {"min_units": 2, "effects": ["护盾", "射程"]},
+        "福星": {"min_units": 3, "effects": ["额外战利品"]},
+        "暗星": {"min_units": 2, "effects": ["攻击力加成"]},
+        "圣光卫士": {"min_units": 3, "effects": ["护甲", "魔抗"]},
+        "未来战士": {"min_units": 2, "effects": ["攻速加成"]}
+    }
+}
