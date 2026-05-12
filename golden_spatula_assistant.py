@@ -498,7 +498,7 @@ class FloatingWindow(QMainWindow):
         
         # 定时器
         self.timer = QTimer()
-        self.timer.timeout.connect(self.update_display)
+        self.timer.timeout.connect(self._update_game_display)
         self.timer.start(2000)
         
         # 托盘图标
