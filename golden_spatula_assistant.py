@@ -1205,11 +1205,11 @@ Tips: {comp.get('tips', 'N/A')}
     
     def _get_trait_matched_recommendations(self):
         """基于羁绊匹配度推荐阵容"""
-        if not self.compositions:
+        if not self.recommender.compositions:
             return []
         
         available = []
-        for comp in self.compositions:
+        for comp in self.recommender.compositions:
             # 检查等级要求
             min_level = comp.get("min_level", 1)
             if self.game_state.level < min_level:
