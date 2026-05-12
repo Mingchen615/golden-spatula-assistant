@@ -1,132 +1,492 @@
 [
     {
-        "name": "星神6法",
-        "level": 8,
-        "min_level": 6,
-        "core_units": ["卡萨丁", "弗拉基米尔", "佐伊", "辛德拉", "阿狸", "维克兹"],
-        "traits": {"星神": 6, "法师": 6},
-        "items": ["蓝霸符", "帽子", "法爆"],
-        "carry": "佐伊",
-        "tank": "卡萨丁",
-        "rating": 9,
-        "difficulty": "medium",
-        "tips": "法师过渡平滑，后期转星神法"
+        "id": "s17_001",
+        "name": "观星九五狙",
+        "rating": "T0",
+        "tags": ["运营", "九五", "狙神", "观星者"],
+        "summary": "后期天花板，多核驱动兼顾爆发与坦度，成型即无敌",
+        "core_units": [
+            {"name": "霞", "cost": 4, "position": "后排输出"},
+            {"name": "烬", "cost": 5, "position": "后排辅助"},
+            {"name": "努努", "cost": 4, "position": "前排坦克"},
+            {"name": "拉莫斯", "cost": 3, "position": "前排辅助"},
+            {"name": "卡尔玛", "cost": 4, "position": "辅助输出"},
+            {"name": "慎", "cost": 4, "position": "前排"},
+            {"name": "贾克斯", "cost": 3, "position": "前排"},
+            {"name": "巴德", "cost": 5, "position": "辅助"},
+            {"name": "布里茨", "cost": 2, "position": "控制"}
+        ],
+        "final_form": "9人口完全体",
+        "core_bonds": ["3狙神", "3观星者", "2暗星", "2堡垒卫士", "2重装战士"],
+        "equipment": [
+            {"role": "主C霞", "items": ["羊刀", "海妖杀手", "海妖杀手"], "note": "攻速叠加持续融化前排"},
+            {"role": "副C烬", "items": ["无尽之刃", "锐利之刃", "最后的轻语"], "note": "定点爆破后排"},
+            {"role": "主坦努努", "items": ["冕卫", "圣盾使誓约", "狂徒铠甲"], "note": "高额护盾打造不死前排"},
+            {"role": "功能坦拉莫斯", "items": ["薄暮法袍", "日炎斗篷"], "note": "群体破甲减疗"}
+        ],
+        "positioning": {
+            "front": "努努、慎、贾克斯前排集中站位",
+            "back": "霞、烬后排角落输出",
+            "tips": "霞烬站角落发挥超远狙击优势，努努顶前排吸收伤害"
+        },
+        "transition": {
+            "early": "3观星者+2未来战士过渡，优先经济海克斯走连胜",
+            "mid": "4-2拉8人口D出霞、努努等核心2星稳住血量"
+        },
+        "timing": [
+            {"stage": "2-1", "action": "拉4人口，走连胜稳血"},
+            {"stage": "2-5", "action": "拉5人口"},
+            {"stage": "3-2", "action": "拉6人口保持血量"},
+            {"stage": "4-2", "action": "拉8人口，大D找核心2星"},
+            {"stage": "5阶段", "action": "拉9人口，补齐5费卡完全成型"}
+        ],
+        "tips": "前期血量低于50不建议强冲，可转低费赌狗阵容稳分"
     },
     {
-        "name": "星神4斗2枪",
-        "level": 8,
-        "min_level": 5,
-        "core_units": ["蔚", "挖掘机", "机器人", "狼人", "EZ", "琴女", "梦魇", "泰达米尔"],
-        "traits": {"星神": 4, "斗士": 4, "强袭枪手": 2},
-        "items": ["死亡之舞", "泰坦", "春哥"],
-        "carry": "EZ",
-        "tank": "蔚",
-        "rating": 8,
-        "difficulty": "easy",
-        "tips": "前期斗士打工，速8找EZ"
+        "id": "s17_002",
+        "name": "暗星双枪九五",
+        "rating": "T0",
+        "tags": ["运营", "九五", "暗星", "双枪"],
+        "summary": "版本最强九五，有无转职都能玩，后期格雷福斯输出爆炸",
+        "core_units": [
+            {"name": "莫德凯撒", "cost": 4, "position": "主C"},
+            {"name": "格雷福斯", "cost": 5, "position": "副C"},
+            {"name": "努努", "cost": 4, "position": "前排"},
+            {"name": "烬", "cost": 5, "position": "辅助输出"},
+            {"name": "卡尔玛", "cost": 4, "position": "辅助"},
+            {"name": "科加斯", "cost": 3, "position": "前排"},
+            {"name": "布里茨", "cost": 2, "position": "控制"},
+            {"name": "慎", "cost": 4, "position": "前排"},
+            {"name": "俄洛伊", "cost": 3, "position": "挂件"}
+        ],
+        "final_form": "9人口完全体",
+        "core_bonds": ["4暗星", "2重装战士", "2枪手", "2狙神"],
+        "equipment": [
+            {"role": "主C铁男", "items": ["饮血剑", "大天使之杖", "珠光护手"], "note": "站场越打越肉"},
+            {"role": "副C格雷福斯", "items": ["青龙刀", "破防者", "暗星转/杀人剑"], "note": "核心输出"},
+            {"role": "主坦努努", "items": ["冰甲", "振奋盔甲", "狂徒铠甲"], "note": "前排吸收伤害"},
+            {"role": "前排科加斯", "items": ["日炎斗篷", "薄暮法袍"], "note": "辅助减疗"}
+        ],
+        "positioning": {
+            "front": "努努、科加斯、慎前排集中",
+            "back": "铁男、格雷福斯后排输出",
+            "tips": "铁男站中间吸收火力，格雷福斯放角落安全输出"
+        },
+        "transition": {
+            "early": "4暗星卡莎/重装提莫过渡，优先做烬的装备",
+            "mid": "中期根据来牌扩充羁绊，有暗星转可追三星卡莎"}
+        ,
+        "timing": [
+            {"stage": "2-1", "action": "连胜过渡最佳，有暗星转直接定阵"},
+            {"stage": "3-5", "action": "拉7人口D到二星卡莎和俄洛伊"},
+            {"stage": "4-1", "action": "根据来牌追三星卡莎或拉8"},
+            {"stage": "5阶段", "action": "上9补齐5费卡"}
+        ],
+        "tips": "有暗星转强度更高，没暗星转开2枪手也很强"
     },
     {
-        "name": "星神4刺",
-        "level": 7,
-        "min_level": 5,
-        "core_units": ["梦魇", "皎月", "卡特琳娜", "艾克", "泰隆", "萨科"],
-        "traits": {"星神": 4, "刺客": 4},
-        "items": ["火炮", "无尽", "轻语"],
-        "carry": "梦魇",
-        "tank": "皎月",
-        "rating": 8,
-        "difficulty": "medium",
-        "tips": "刺客爆发高，需要前排吸收伤害"
+        "id": "s17_003",
+        "name": "重装提莫",
+        "rating": "T0",
+        "tags": ["赌狗", "重装", "一费", "法系"],
+        "summary": "版本超模一费赌狗，又肉又猛的毒瘤阵容",
+        "core_units": [
+            {"name": "提莫", "cost": 1, "position": "主C"},
+            {"name": "蕾欧娜", "cost": 1, "position": "主坦"},
+            {"name": "乐芙兰", "cost": 2, "position": "副C"},
+            {"name": "佐伊", "cost": 2, "position": "辅助"},
+            {"name": "娜美", "cost": 3, "position": "辅助"},
+            {"name": "丽桑卓", "cost": 2, "position": "辅助"},
+            {"name": "俄洛伊", "cost": 3, "position": "前排"},
+            {"name": "慎", "cost": 4, "position": "前排"}
+        ],
+        "final_form": "8人口完全体",
+        "core_bonds": ["6重装战士", "3法师/法官"],
+        "equipment": [
+            {"role": "主C提莫", "items": ["鬼索狂暴之刃", "巨杀", "魔法帽/科技枪"], "note": "高攻速配合技能释放"},
+            {"role": "主坦蕾欧娜", "items": ["板甲", "狂徒铠甲", "振奋盔甲"], "note": "优先做纯肉装"},
+            {"role": "副C乐芙兰/佐伊", "items": ["虚空杖", "鬼书", "青龙刀/法爆"], "note": "补充法系输出"}
+        ],
+        "positioning": {
+            "front": "蕾欧娜、俄洛伊、慎前排顶伤",
+            "back": "提莫后排角落安全输出",
+            "tips": "提莫必须放后排角落避免被切，法官效果优先平A+最大生命"
+        },
+        "transition": {
+            "early": "不拉等级，用重装+法师过渡走连败",
+            "mid": "3-1大D出三星提莫和蕾欧娜，后续补羁绊"}
+        ,
+        "timing": [
+            {"stage": "1阶段", "action": "不升人口，走连败拿装备"},
+            {"stage": "3-1", "action": "大D出三星提莫和蕾欧娜"},
+            {"stage": "3-2后", "action": "卡利息慢D追三"},
+            {"stage": "4-2", "action": "拉8开6重装2/3法官"}
+        ],
+        "tips": "开局有羊刀散件+胡体系内牌即可定阵，有同行D牌受限可转牧羊娜美"
     },
     {
-        "name": "宇航3狙2重",
-        "level": 8,
-        "min_level": 6,
-        "core_units": ["寒冰", "烬", "女警", "纳尔", "泰坦", "孙悟空", "波比"],
-        "traits": {"宇航员": 3, "狙神": 3, "重装战士": 2},
-        "items": ["羊刀", "破败", "分裂弓"],
-        "carry": "寒冰",
-        "tank": "纳尔",
-        "rating": 8,
-        "difficulty": "easy",
-        "tips": "狙神羁绊配合宇航员提升射程"
+        "id": "s17_004",
+        "name": "牧羊娜美",
+        "rating": "T0",
+        "tags": ["赌狗", "牧羊", "三费", "法系"],
+        "summary": "高分局热门'盗宗'阵容，5牧羊羁绊加持下娜美超模表现",
+        "core_units": [
+            {"name": "娜美", "cost": 3, "position": "主C"},
+            {"name": "努努", "cost": 4, "position": "前排"},
+            {"name": "卡尔玛", "cost": 4, "position": "副C"},
+            {"name": "塔姆", "cost": 5, "position": "前排辅助"},
+            {"name": "索尔", "cost": 5, "position": "辅助"},
+            {"name": "加里奥", "cost": 4, "position": "前排"},
+            {"name": "科加斯", "cost": 3, "position": "前排"},
+            {"name": "派克", "cost": 4, "position": "控制"}
+        ],
+        "final_form": "9人口完全体",
+        "core_bonds": ["5牧羊人", "4暗星/重装"],
+        "equipment": [
+            {"role": "主C娜美", "items": ["珠光护手", "纳什之牙", "青龙刀/纳什/魔法帽"], "note": "核心输出装"},
+            {"role": "主坦努努", "items": ["冰甲", "振奋盔甲", "狂徒铠甲/冕卫"], "note": "前排核心"},
+            {"role": "副C卡尔玛", "items": ["虚空杖", "鬼书", "青龙刀/法爆"], "note": "辅助输出"}
+        ],
+        "positioning": {
+            "front": "努努、塔姆、加里奥前排",
+            "back": "娜美、卡尔玛后排输出",
+            "tips": "娜美放中间位置确保生存，有牧羊纹章可开更高羁绊"
+        },
+        "transition": {
+            "early": "3牧羊/重装提莫过渡，优先给娜美做装备",
+            "mid": "4-2左右拉8，大D全员二星"}
+        ,
+        "timing": [
+            {"stage": "1-2阶段", "action": "法系散件开局"},
+            {"stage": "4-2", "action": "拉8人口大D全员二星"},
+            {"stage": "5阶段", "action": "上9补加里奥/派克"},
+            {"stage": "中后期", "action": "可追三星四费'偷鸡'"}
+        ],
+        "tips": "重装提莫有同行时的最佳替代阵容，中后期上限高"
     },
     {
-        "name": "赌狗VN",
-        "level": 6,
-        "min_level": 3,
-        "core_units": ["VN", "韦鲁斯", "艾希", "卡尔玛", "璐璐", "琴女"],
-        "traits": {"暗星": 4, "狙神": 2, "仙术师": 2},
-        "items": ["羊刀", "分裂弓", "水银"],
-        "carry": "VN",
-        "tank": "璐璐",
-        "rating": 7,
-        "difficulty": "hard",
-        "tips": "需要在6人口搜3星VN"
+        "id": "s17_005",
+        "name": "木灵库奇",
+        "rating": "T1",
+        "tags": ["赌狗", "木灵", "四费", "物理"],
+        "summary": "7木灵复制机制，三星库奇无解横推全场",
+        "core_units": [
+            {"name": "库奇", "cost": 4, "position": "主C"},
+            {"name": "拉莫斯", "cost": 3, "position": "主坦"},
+            {"name": "波比", "cost": 1, "position": "前排"},
+            {"name": "纳尔", "cost": 4, "position": "辅助"},
+            {"name": "巴德", "cost": 5, "position": "辅助"},
+            {"name": "瑞文", "cost": 4, "position": "副C"},
+            {"name": "菲兹", "cost": 3, "position": "辅助"},
+            {"name": "小木灵", "cost": 1, "position": "挂件"},
+            {"name": "丽桑卓", "cost": 2, "position": "辅助"}
+        ],
+        "final_form": "9人口完全体",
+        "core_bonds": ["7木灵族", "2魔术师", "2暗星"],
+        "equipment": [
+            {"role": "主C库奇", "items": ["羊刀", "无尽之刃", "正义之拳"], "note": "三星后爆炸伤害"},
+            {"role": "主坦拉莫斯", "items": ["冕卫", "日炎斗篷", "石板甲"], "note": "前排核心"},
+            {"role": "副C瑞文", "items": ["杀人剑", "巨杀", "饮血剑"], "note": "物理补充"}
+        ],
+        "positioning": {
+            "front": "拉莫斯、波比、小木灵前排",
+            "back": "库奇、纳尔、巴德后排",
+            "tips": "利用木灵复制格子机制，库奇放复制位收益最大化"
+        },
+        "transition": {
+            "early": "3木灵过渡，优先拿经济海克斯如'升级咯'",
+            "mid": "4-2升至8开7木灵利用复制格子刷库奇"}
+        ,
+        "timing": [
+            {"stage": "1-2阶段", "action": "3木灵过渡，优先经济海克斯"},
+            {"stage": "4-2", "action": "拉8开7木灵，利用复制格子"},
+            {"stage": "5阶段", "action": "追三星库奇+三星龙龟"},
+            {"stage": "6阶段", "action": "锁血后冲人口上9"}
+        ],
+        "tips": "7木灵羁绊触发的复制格子是核心，追三星库奇成型后几乎无解"
     },
     {
-        "name": "未来战士4剑",
-        "level": 9,
-        "min_level": 7,
-        "core_units": ["慎", "菲兹", "凯南", "孙悟空", "艾瑞莉娅", "易大师", "卡莎", "锤石"],
-        "traits": {"未来战士": 4, "剑士": 4},
-        "items": ["火炮", "饮血", "无尽"],
-        "carry": "易大师",
-        "tank": "慎",
-        "rating": 9,
-        "difficulty": "hard",
-        "tips": "需要9人口成型，后期最强阵容之一"
+        "id": "s17_006",
+        "name": "热寂铁男",
+        "rating": "T0",
+        "tags": ["赌狗", "暗星", "四费", "法系"],
+        "summary": "铁男专属强化热寂，技能变全屏光环，成型即吃分",
+        "core_units": [
+            {"name": "莫德凯撒", "cost": 4, "position": "主C"},
+            {"name": "卡尔玛", "cost": 4, "position": "副C"},
+            {"name": "努努", "cost": 4, "position": "前排"},
+            {"name": "烬", "cost": 5, "position": "辅助输出"},
+            {"name": "布里茨", "cost": 2, "position": "控制"},
+            {"name": "俄洛伊", "cost": 3, "position": "前排"},
+            {"name": "小木灵", "cost": 1, "position": "挂件"},
+            {"name": "丽桑卓", "cost": 2, "position": "辅助"}
+        ],
+        "final_form": "8人口完全体",
+        "core_bonds": ["4暗星", "4重装战士", "3牧羊人"],
+        "equipment": [
+            {"role": "主C铁男", "items": ["饮血剑", "大天使之杖", "珠光护手"], "note": "热寂核心三件套"},
+            {"role": "副C卡尔玛", "items": ["纳什之牙", "珠光护手", "虚空杖"], "note": "补充法系输出"},
+            {"role": "主坦努努", "items": ["冕卫", "日炎斗篷", "狂徒铠甲"], "note": "吸收伤害灼烧敌人"}
+        ],
+        "positioning": {
+            "front": "努努、俄洛伊、小木灵前排",
+            "back": "铁男、卡尔玛后排",
+            "tips": "铁男站中间持续输出光环伤害，烬/布里茨放角落控制"
+        },
+        "transition": {
+            "early": "重装+暗星羁绊过渡，有法系装备直接给铁男",
+            "mid": "3-2拉6大D体系内卡2星，4-3前必须追出三星铁男"}
+        ,
+        "timing": [
+            {"stage": "1-2阶段", "action": "重装+暗星过渡，走连胜"},
+            {"stage": "3-2", "action": "拉6人口大D全员2星"},
+            {"stage": "4-3", "action": "最晚此时必须三星铁男"},
+            {"stage": "4阶段后", "action": "停止D牌，拉人口开羁绊"}
+        ],
+        "tips": "必须拿到热寂强化符文才建议玩，否则强度大降"
     },
     {
-        "name": "银河魔装",
-        "level": 8,
-        "min_level": 6,
-        "core_units": ["女枪", "死歌", "泽拉斯", "拉克丝", "索尔", "卡西奥佩娅"],
-        "traits": {"银河魔装机神": 3, "魔法师": 6},
-        "items": ["帽子", "法爆", "蓝霸符"],
-        "carry": "女枪",
-        "tank": "兰博",
-        "rating": 9,
-        "difficulty": "medium",
-        "tips": "魔装机甲合体后战斗力极强"
+        "id": "s17_007",
+        "name": "新星九五",
+        "rating": "T1",
+        "tags": ["运营", "九五", "新星", "挑战"],
+        "summary": "中期强势锁血，后期上限高的万金油阵容",
+        "core_units": [
+            {"name": "男枪", "cost": 5, "position": "主C"},
+            {"name": "剑姬", "cost": 4, "position": "副C"},
+            {"name": "莫甘娜", "cost": 4, "position": "辅助"},
+            {"name": "慎", "cost": 4, "position": "前排"},
+            {"name": "塔姆", "cost": 5, "position": "前排辅助"},
+            {"name": "阿卡丽", "cost": 4, "position": "副C"},
+            {"name": "剑魔", "cost": 3, "position": "前排"},
+            {"name": "娑娜", "cost": 3, "position": "辅助"}
+        ],
+        "final_form": "8-9人口完全体",
+        "core_bonds": ["3新星特工队", "4挑战者", "2堡垒"],
+        "equipment": [
+            {"role": "主C男枪", "items": ["无尽之刃", "最后的轻语", "巨杀"], "note": "核心物理输出"},
+            {"role": "副C剑姬", "items": ["羊刀", "珠光护手", "科技枪"], "note": "持续输出"},
+            {"role": "主坦慎", "items": ["石像鬼板甲", "狂徒铠甲", "冕卫"], "note": "前排核心"}
+        ],
+        "positioning": {
+            "front": "慎、塔姆、剑魔前排",
+            "back": "男枪、剑姬、阿卡丽后排",
+            "tips": "挑战者站位分散，男枪放中间确保输出环境"
+        },
+        "transition": {
+            "early": "新星+挑战过渡，稳定血量",
+            "mid": "4-2拉8启动搜2星核心"}
+        ,
+        "timing": [
+            {"stage": "2-1", "action": "新星/挑战过渡，保持连胜"},
+            {"stage": "4-2", "action": "拉8启动，搜2星剑圣1星千珏"},
+            {"stage": "5阶段", "action": "4斗4狂战，剑姬位置先用阿卡丽代替"},
+            {"stage": "后期", "action": "上9换阿卡丽补挑战转/狂战转"}
+        ],
+        "tips": "可根据转职补更高羁绊上限，斗转+挑战转=天花板"
     },
     {
-        "name": "破败VN",
-        "level": 7,
-        "min_level": 5,
-        "core_units": ["VN", "赫卡里姆", "潘森", "弗拉基米尔", "瑞兹", "卢锡安"],
-        "traits": {"破败军团": 6, "游侠": 2},
-        "items": ["羊刀", "分裂弓", "死亡之刃"],
-        "carry": "VN",
-        "tank": "潘森",
-        "rating": 8,
-        "difficulty": "medium",
-        "tips": "破败军团提供高额攻击力加成"
+        "id": "s17_008",
+        "name": "斗狂剑圣",
+        "rating": "T1",
+        "tags": ["运营", "斗士", "狂战", "九五"],
+        "summary": "中期强势锁血，后期上限高，适配环境广",
+        "core_units": [
+            {"name": "易", "cost": 4, "position": "主C"},
+            {"name": "塔姆", "cost": 5, "position": "前排辅助"},
+            {"name": "千珏", "cost": 3, "position": "副C"},
+            {"name": "剑姬", "cost": 4, "position": "副C"},
+            {"name": "莫甘娜", "cost": 4, "position": "辅助"},
+            {"name": "厄加特", "cost": 4, "position": "辅助"},
+            {"name": "古拉加斯", "cost": 3, "position": "前排"},
+            {"name": "卑尔维斯", "cost": 5, "position": "挂件"}
+        ],
+        "final_form": "9人口完全体",
+        "core_bonds": ["4斗士", "4狂战士", "2挑战者", "2新星特攻队"],
+        "equipment": [
+            {"role": "主C易", "items": ["夜刃", "巨杀", "水银"], "note": "核心三件套"},
+            {"role": "副C千珏", "items": ["羊刀", "海妖杀手"], "note": "后排补充输出"},
+            {"role": "副C剑姬", "items": ["夜刃", "饮血剑", "水银"], "note": "持续作战"},
+            {"role": "前排塔姆", "items": ["薄暮法袍", "日炎斗篷"], "note": "辅助减疗"}
+        ],
+        "positioning": {
+            "front": "塔姆、古拉加斯、厄加特前排",
+            "back": "易、千珏、剑姬后排",
+            "tips": "斗士站位集中吃伤害，狂战分散站位确保输出"
+        },
+        "transition": {
+            "early": "观星卡牌女警过渡，或发什么用什么",
+            "mid": "4-2拉8启动搜2星剑圣1星千珏"}
+        ,
+        "timing": [
+            {"stage": "1-3阶段", "action": "混到4-2拉8启动"},
+            {"stage": "4-2", "action": "拉8启动搜2星剑圣1星千珏"},
+            {"stage": "5阶段", "action": "4斗4狂战，可8级追3星4费"},
+            {"stage": "后期", "action": "上9把阿卡丽换剑姬"}
+        ],
+        "tips": "可根据挑战转、狂战转、灵能转、斗转补更高上限"
     },
     {
-        "name": "六福星",
-        "level": 8,
-        "min_level": 5,
-        "core_units": ["福星", "诺手", "卡特琳娜", "金克丝", "塔姆", "凯隐"],
-        "traits": {"福星": 6},
-        "items": ["法爆", "帽子", "科技枪"],
-        "carry": "金克丝",
-        "tank": "塔姆",
-        "rating": 10,
-        "difficulty": "hard",
-        "tips": "连败收菜，高风险高回报"
+        "id": "s17_009",
+        "name": "闭环小法",
+        "rating": "T1",
+        "tags": ["运营", "木灵", "法师", "狙神"],
+        "summary": "7木灵+3观星者闭环机制，后期稳定锁血",
+        "core_units": [
+            {"name": "维迦", "cost": 5, "position": "主C"},
+            {"name": "娜美", "cost": 3, "position": "辅助"},
+            {"name": "纳尔", "cost": 4, "position": "辅助"},
+            {"name": "莎弥拉", "cost": 4, "position": "副C"},
+            {"name": "布里茨", "cost": 2, "position": "控制"},
+            {"name": "格温", "cost": 4, "position": "辅助"},
+            {"name": "亚拉斯特", "cost": 4, "position": "辅助"},
+            {"name": "菲兹", "cost": 3, "position": "辅助"},
+            {"name": "内瑟斯", "cost": 2, "position": "前排"}
+        ],
+        "final_form": "9人口完全体",
+        "core_bonds": ["7木灵族", "3观星者", "2狙神"],
+        "equipment": [
+            {"role": "主C小法", "items": ["纳什之牙", "珠光护手", "青龙刀"], "note": "法系核心输出"},
+            {"role": "副C莎弥拉", "items": ["最后的轻语", "杀人剑", "破防者"], "note": "物理补充"},
+            {"role": "前排内瑟斯", "items": ["日炎斗篷", "反甲", "离子火花"], "note": "前排减疗"}
+        ],
+        "positioning": {
+            "front": "内瑟斯、布里茨前排",
+            "back": "小法、娜美、纳尔后排",
+            "tips": "利用木灵复制格子，小法放复制位收益最大化"
+        },
+        "transition": {
+            "early": "3木灵+3观星过渡，稳定血量",
+            "mid": "4-2拉8开7木灵追三星核心"}
+        ,
+        "timing": [
+            {"stage": "2-1", "action": "3木灵+3观星过渡"},
+            {"stage": "4-2", "action": "拉8开7木灵"},
+            {"stage": "5阶段", "action": "追三星小法+三星纳尔"},
+            {"stage": "后期", "action": "上9补齐5费卡"}
+        ],
+        "tips": "木灵复制格子是核心，追出三星四费后期无敌"
     },
     {
-        "name": "圣光大眼",
-        "level": 8,
-        "min_level": 6,
-        "core_units": ["韦鲁斯", "辛德拉", "光辉", "瑞雯", "蕾欧娜", "卡尔玛"],
-        "traits": {"圣光卫士": 6, "大魔法师": 2},
-        "items": ["蓝霸符", "法爆", "帽子"],
-        "carry": "韦鲁斯",
-        "tank": "蕾欧娜",
-        "rating": 8,
-        "difficulty": "easy",
-        "tips": "圣光卫士护盾厚实"
+        "id": "s17_010",
+        "name": "织命观星女警",
+        "rating": "T0",
+        "tags": ["赌狗", "织命", "观星", "一费"],
+        "summary": "成型快、内卷度低，新手也能轻松上手的T0赌狗",
+        "core_units": [
+            {"name": "凯特琳", "cost": 1, "position": "主C"},
+            {"name": "崔斯特", "cost": 2, "position": "副C"},
+            {"name": "贾克斯", "cost": 3, "position": "前排"},
+            {"name": "亚托克斯", "cost": 3, "position": "前排"},
+            {"name": "泰隆", "cost": 2, "position": "副C"},
+            {"name": "米利欧", "cost": 2, "position": "辅助"},
+            {"name": "库奇", "cost": 4, "position": "辅助"},
+            {"name": "瑞雯", "cost": 4, "position": "辅助"}
+        ],
+        "final_form": "8人口完全体",
+        "core_bonds": ["4织命人", "3观星者", "2堡垒卫士", "2游侠"],
+        "equipment": [
+            {"role": "主C女警", "items": ["鬼索狂暴之刃", "海妖杀手", "无尽之刃"], "note": "核心输出"},
+            {"role": "副C崔斯特", "items": ["纳什之牙", "灭世者之帽", "鬼书"], "note": "法系辅助"},
+            {"role": "主坦贾克斯", "items": ["狂徒铠甲", "荆棘之甲", "石像鬼板甲"], "note": "前排核心"}
+        ],
+        "positioning": {
+            "front": "贾克斯、亚托克斯前排",
+            "back": "女警、崔斯特后排角落",
+            "tips": "女警放角落确保安全输出，观星格子提供双倍加成"
+        },
+        "transition": {
+            "early": "不升人口走连败，3-2大D追三星",
+            "mid": "三星后拉6补羁绊稳血"}
+        ,
+        "timing": [
+            {"stage": "1-3阶段", "action": "不升人口走连败拿装备"},
+            {"stage": "3-2", "action": "打完石头人大D一波，追女警/卡牌/贾克斯三星"},
+            {"stage": "4阶段", "action": "核心三星后拉6，补织命/观星挂件"},
+            {"stage": "5阶段", "action": "拉8补齐4织命人"}
+        ],
+        "tips": "勋章星座无脑冲，喷泉星座(回蓝)对女警收益低不建议硬玩"
+    },
+    {
+        "id": "s17_011",
+        "name": "堡垒龟机",
+        "rating": "T1",
+        "tags": ["运营", "堡垒", "斗士", "机械"],
+        "summary": "双堡垒前排+机械克制，版本冷门上分阵容",
+        "core_units": [
+            {"name": "库奇", "cost": 4, "position": "主C"},
+            {"name": "凯瑟琳", "cost": 3, "position": "副C"},
+            {"name": "波比", "cost": 1, "position": "前排"},
+            {"name": "慎", "cost": 4, "position": "前排"},
+            {"name": "龙龟", "cost": 4, "position": "前排"},
+            {"name": "奥恩", "cost": 4, "position": "主坦"},
+            {"name": "贾克斯", "cost": 3, "position": "辅助"},
+            {"name": "亚托克斯", "cost": 3, "position": "辅助"}
+        ],
+        "final_form": "8人口完全体",
+        "core_bonds": ["4堡垒卫士", "3斗士", "2枪手"],
+        "equipment": [
+            {"role": "主C库奇", "items": ["羊刀", "无尽之刃", "正义之拳"], "note": "核心物理输出"},
+            {"role": "副C凯瑟琳", "items": ["杀人剑", "巨杀", "饮血剑"], "note": "辅助输出"},
+            {"role": "主坦奥恩", "items": ["石板甲", "狂徒铠甲", "绿甲"], "note": "前排核心"}
+        ],
+        "positioning": {
+            "front": "奥恩、龙龟、慎前排",
+            "back": "库奇、凯瑟琳后排",
+            "tips": "堡垒站位集中吸收伤害，库奇后排安全输出"
+        },
+        "transition": {
+            "early": "堡垒+斗士过渡，稳定血量",
+            "mid": "4-2拉8启动"}
+        ,
+        "timing": [
+            {"stage": "2-1", "action": "堡垒+斗士过渡"},
+            {"stage": "4-2", "action": "拉8启动搜核心"},
+            {"stage": "5阶段", "action": "追三星四费"},
+            {"stage": "后期", "action": "上9补5费卡"}
+        ],
+        "tips": "版本冷门不内卷，适合作为备选阵容"
+    },
+    {
+        "id": "s17_012",
+        "name": "太空娜美",
+        "rating": "T1",
+        "tags": ["运营", "太空", "法系", "狙神"],
+        "summary": "太空律动高坦度+娜美控制，版本强势法系运营",
+        "core_units": [
+            {"name": "娜美", "cost": 3, "position": "主C"},
+            {"name": "奥恩", "cost": 4, "position": "前排"},
+            {"name": "布里茨", "cost": 2, "position": "控制"},
+            {"name": "薇古丝", "cost": 3, "position": "辅助"},
+            {"name": "慎", "cost": 4, "position": "前排"},
+            {"name": "烬", "cost": 5, "position": "副C"},
+            {"name": "莎弥拉", "cost": 4, "position": "副C"},
+            {"name": "丽桑卓", "cost": 2, "position": "辅助"},
+            {"name": "内瑟斯", "cost": 2, "position": "前排"}
+        ],
+        "final_form": "9人口完全体",
+        "core_bonds": ["4太空律动", "2狙神", "2重装战士"],
+        "equipment": [
+            {"role": "主C娜美", "items": ["珠光护手", "纳什之牙", "青龙刀"], "note": "核心法系输出"},
+            {"role": "副C烬", "items": ["无尽之刃", "最后的轻语", "杀人剑"], "note": "物理补充"},
+            {"role": "副C莎弥拉", "items": ["巨杀", "饮血剑", "水银"], "note": "辅助输出"},
+            {"role": "主坦奥恩", "items": ["石板甲", "狂徒铠甲", "振奋盔甲"], "note": "前排核心"}
+        ],
+        "positioning": {
+            "front": "奥恩、慎、内瑟斯前排",
+            "back": "娜美、烬、莎弥拉后排",
+            "tips": "太空羁绊提供坦度，娜美放中间持续控制"
+        },
+        "transition": {
+            "early": "太空+狙神过渡，稳定血量",
+            "mid": "4-2拉8启动"}
+        ,
+        "timing": [
+            {"stage": "2-1", "action": "太空+狙神过渡"},
+            {"stage": "4-2", "action": "拉8启动"},
+            {"stage": "5阶段", "action": "上9补齐5费卡"},
+            {"stage": "后期", "action": "完全成型后无敌"}
+        ],
+        "tips": "太空律动羁绊提供高额护盾，前排非常肉"
     }
 ]

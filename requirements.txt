@@ -1,17 +1,19 @@
-# 金铲铲助手依赖
-# Python 3.8+ required (Python 3.14 compatible)
+# Golden Spatula Assistant - Requirements
+# Python 3.8+ required
 
-# Core
+# Core GUI Framework
 PyQt5>=5.15.0
-numpy>=1.20.0
-opencv-python>=4.5.0
-Pillow>=9.0.0
 
-# OCR
-pytesseract>=0.3.8
-
-# Windows API
+# Windows API (for future screen capture)
 pywin32>=300
+
+# Screen capture (for future OCR feature)
+mss>=4.0.3
+
+# Image processing (for future OCR feature)
+Pillow>=9.0.0
+opencv-python>=4.5.0
+numpy>=1.20.0
 
 # Logging
 colorlog>=6.0.0
