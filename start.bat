@@ -1,6 +1,6 @@
 @echo off
 cd /d "%~dp0"
-echo Starting Golden Spatula Assistant...
+echo Starting JinChanChan Assistant...
 echo.
 
 :: Check Python
